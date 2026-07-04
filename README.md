@@ -6,6 +6,8 @@ This repository does **not** contain any PlayStation BIOS, game disc image, extr
 
 ![Tekken 3 running on macOS](assets/tekken3-macos-menu.png)
 
+![Tekken 3 playable fight on macOS](assets/tekken3-macos-fight.jpeg)
+
 ## Status
 
 - Boots locally on macOS.
@@ -47,4 +49,6 @@ To reproduce this work you need your own legally obtained PlayStation BIOS and T
 ## Related
 
 - Upstream project: https://github.com/mstan/psxrecomp
-- Local proof screenshot: `assets/tekken3-macos-menu.png`
+- Local proof screenshots:
+  - `assets/tekken3-macos-menu.png`
+  - `assets/tekken3-macos-fight.jpeg`
