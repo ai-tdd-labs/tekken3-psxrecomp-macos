@@ -1,0 +1,14 @@
+.DS_Store
+*.bin
+*.cue
+*.iso
+*.img
+*.chd
+*.pbp
+*.exe
+*.EXE
+*.mcd
+generated/
+build/
+runtime/build/
+games/tekken3/SLUS_004.02
